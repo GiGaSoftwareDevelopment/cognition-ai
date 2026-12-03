@@ -7,7 +7,7 @@ Cognition account, choose what your assistant may do, and can see and undo every
 [Settings › Connected AI](https://app.evolving-cognition.com/connected-ai). Your assistant cannot
 transcribe a video from the chat; see [Videos and transcripts](#videos-and-transcripts).
 
-The connector is part of Cognition Pro. See the plans at https://app.evolving-cognition.com/subscribe.
+Using the connector takes Cognition Pro. See the plans at https://app.evolving-cognition.com/subscribe.
 
 ## Install
 

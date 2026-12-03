@@ -58,9 +58,16 @@ Claude Code shows no card. Without one, study in the chat, steps 3 to 6.
 - When the user asks for questions due, call `get_practice_questions`. Ask each one as quiz-me does:
   the question and its choices, one at a time, and "pick all that apply" when `multipleAnswers` is
   true. Map the reply to the listed choice ids.
-- Check each with `check_quiz_answer`, tell the user whether they were right, name the correct
-  choices and give the explanation when there is one.
-- Keep each answer as its `quizId`, `questionId` and `choiceIds`. A skipped question is left out.
+- A `typed` question has no choices: the user answers in their own words. A `cloze` question shows
+  its `text` with each blank numbered; ask for the words of every blank, in number order.
+- Check each with `check_quiz_answer`: `choiceIds`, or `answer` for a typed question, or `gaps` for
+  a cloze (one per blank, `""` for a blank left empty). Tell the user whether they were right, name
+  the correct choices or words and give the explanation when there is one. When typed words or gaps
+  are not `exactMatch`, judge them by `guidance` as **correct**, **close** or **wrong**, as you judge
+  a card.
+- Keep each answer as its `quizId`, `questionId` and `choiceIds`, or its `answer` or `gaps` with
+  your `verdict`. A skipped question is left out.
+- If the result says picture questions are due, tell the user they answer those in Cognition.
 
 ## 6. Finish and save
 

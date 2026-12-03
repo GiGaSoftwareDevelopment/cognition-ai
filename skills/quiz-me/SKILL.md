@@ -69,6 +69,8 @@ Claude Code shows no card. Without one, run the quiz in the chat, steps 3 to 5.
   Any other question takes exactly one choice.
 - Map the user's reply (a letter, a number or the choice text) to the choice ids `get_quiz` listed.
   If the reply is unclear, ask again.
+- When `get_quiz` says the quiz also holds typed-answer, fill-in-the-blank or picture questions,
+  tell the user once that they answer those in Cognition.
 
 ## 4. Check each answer
 
@@ -84,7 +86,7 @@ Claude Code shows no card. Without one, run the quiz in the chat, steps 3 to 5.
 - When the questions are done, tell the user how many they got right out of the total.
 - Ask whether to save the result. Saying no is fine: it was practice, and nothing is recorded.
 - To save, call `save_quiz_result` with `quizId`, the workspace pair and all the answers. It does not
-  save at once. It returns a confirmation with the score and "Saved results can't be undone", plus a
+  save at once. It returns a confirmation with the score and "Saving can't be undone", plus a
   `confirmationToken`. Show the user that score and ask. Only after a clear yes, call
   `save_quiz_result` again with exactly the same arguments plus the `confirmationToken`. Claude Code
   shows its own confirmation form instead, which the user answers.
