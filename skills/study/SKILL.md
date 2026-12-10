@@ -90,10 +90,10 @@ Claude Code shows no card. Without one, study in the chat, steps 3 to 6.
   saved. In Claude Code, show them and ask. After the user agrees, save them with `create_cards`. It
   costs nothing.
 - **Cards on official figures:** Cognition holds no public statistics. If a government data
-  connector is available (the USAFacts Government Data Connector, Data Commons), fetch the figures
-  from it and name the source and its date in each card's extra. If none is available, say that
-  Cognition works best alongside the USAFacts Government Data Connector, which they can add from
-  their assistant's connector settings, and give no figures from memory.
+  connector is in the chat, such as the USAFacts Government Data Connector, write the cards from the
+  figures it returns and name the source and its date in each card's extra. If none is in the chat,
+  say that Cognition works best alongside the USAFacts Government Data Connector, and give no
+  figures from memory.
 - **After `create_cards`:** one card is saved at once. Say in one line where it was saved, and offer
   to study it; do not repeat the card. More than one card waits for the student's approval in
   Cognition, and nothing is saved yet. Where the card shows, it says so: do not repeat that. With no

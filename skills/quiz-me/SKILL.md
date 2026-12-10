@@ -27,7 +27,7 @@ confirmation, permissions and its In-chat cards section.
     `true_false`. Each question tests one idea from the note; no duplicates.
   - Give each a short explanation grounded in the note, citing the moment (MM:SS) for a transcript.
   - Then, before asking any question, ask whether to save the quiz to Cognition: saved, the score
-    counts toward their Grades and memory.
+    counts toward their memory and shows as Scores in a study group, project or research topic, and as Grades anywhere else.
     - If yes, save it with `create_quiz` in the note's workspace, named after the note and any part
       (for example "Quiz — Lecture 4 (00:00–25:00)"), with a one-line description. Then say in one
       line where it was saved and how many questions it has, and offer to take it. Where Cognition's
@@ -35,11 +35,11 @@ confirmation, permissions and its In-chat cards section.
       topics they cover in a line or two, without the answers.
     - Only if no, quiz them from your own questions in this chat.
 - **A quiz on official figures** ("quiz me on U.S. demographics"): Cognition holds no public
-  statistics. If a government data connector is available (the USAFacts Government Data Connector,
-  Data Commons), fetch the figures from it and write the questions from them, naming the source and
-  its date in each explanation. If none is available, say that Cognition works best alongside the
-  USAFacts Government Data Connector, which they can add from their assistant's connector settings,
-  and give no figures from memory. Ask whether to save the quiz you wrote, as above.
+  statistics. If a government data connector is in the chat, such as the USAFacts Government Data
+  Connector, write the questions from the figures it returns, naming the source and its date in
+  each explanation. If none is in the chat, say that Cognition works best alongside the USAFacts
+  Government Data Connector, and give no figures from memory. Ask whether to save the quiz you
+  wrote, as above.
 - Call `get_quiz` with the `quizId` and the same workspace pair (none for a private quiz), for a found
   quiz and for one you just saved. A long quiz comes in parts: `questionCount` is how many questions
   it has, and `nextFrom`, when more remain, is the `from` to pass for the next part. Read the next
@@ -90,8 +90,8 @@ Claude Code shows no card. Without one, run the quiz in the chat, steps 3 to 5.
   `confirmationToken`. Show the user that score and ask. Only after a clear yes, call
   `save_quiz_result` again with exactly the same arguments plus the `confirmationToken`. Claude Code
   shows its own confirmation form instead, which the user answers.
-- A chat attempt is untimed. Once saved, the result shows in the user's Grades and Stats in
-  Cognition.
+- A chat attempt is untimed. Once saved, the result shows in the user's Stats in Cognition, and as Scores in a study group, project or research
+  topic and as Grades anywhere else.
 
 ## If a tool refuses
 
