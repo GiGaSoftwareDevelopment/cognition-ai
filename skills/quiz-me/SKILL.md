@@ -47,7 +47,7 @@ confirmation, permissions and its In-chat cards section.
 
 ## 2. When Cognition's quiz card shows
 
-In claude.ai and ChatGPT, `get_quiz` opens the quiz card. The card asks the questions, checks each
+In the Claude apps and ChatGPT, `get_quiz` opens the quiz card. The card asks the questions, checks each
 answer, shows the score and offers Save score.
 
 - Do not ask its questions, check its answers or ask to save in the chat.

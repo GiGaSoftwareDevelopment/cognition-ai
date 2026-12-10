@@ -64,7 +64,7 @@ because the user's trust in this connection depends on it.
 
 ## In-chat cards
 
-In claude.ai and ChatGPT, some Cognition tools open a card in the chat. Claude Code shows no card:
+In the Claude apps and ChatGPT, some Cognition tools open a card in the chat. Claude Code shows no card:
 there you get the structured content and answer in text, as the rest of this skill and the other
 skills describe.
 
