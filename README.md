@@ -1,6 +1,6 @@
-# Cognition for your AI assistant
+# Evolving Cognition for your AI assistant
 
-Use Cognition from the Claude apps, Cowork, Claude Code, ChatGPT or any assistant that supports MCP.
+Use Evolving Cognition from the Claude apps, Cowork, Claude Code, ChatGPT or any assistant that supports MCP.
 Cognition is a study app: workspaces for your courses, notes, quizzes, flashcards and grades,
 deadlines, tasks, bookmarks, documents, transcripts and a journal. You sign in with your own
 Cognition account, choose what your assistant may do, and can see and undo everything it did from

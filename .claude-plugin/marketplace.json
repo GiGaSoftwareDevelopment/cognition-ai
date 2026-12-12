@@ -1,6 +1,6 @@
 {
   "name": "cognition-ai",
-  "description": "The Cognition connector and skills for Claude Code.",
+  "description": "The Evolving Cognition connector and skills for Claude Code.",
   "owner": {
     "name": "GiGaSoftware Inc.",
     "url": "https://evolving-cognition.com"
@@ -9,7 +9,7 @@
     {
       "name": "evolving-cognition",
       "source": "./",
-      "description": "Use Cognition from Claude: sign in with your Cognition account and work with your own notes, quizzes, flashcards, deadlines, tasks, bookmarks, transcripts and SVG documents.",
+      "description": "Use Evolving Cognition from Claude: sign in with your Cognition account and work with your own notes, quizzes, flashcards, deadlines, tasks, bookmarks, transcripts and SVG documents.",
       "category": "productivity"
     }
   ]
