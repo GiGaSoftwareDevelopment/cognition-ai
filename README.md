@@ -4,35 +4,24 @@ Use Evolving Cognition from the Claude apps, Cowork, Claude Code, ChatGPT or any
 Cognition is a study app: workspaces for your courses, notes, quizzes, flashcards and grades,
 deadlines, tasks, bookmarks, documents, transcripts and a journal. You sign in with your own
 Cognition account, choose what your assistant may do, and can see and undo everything it did from
-[Settings › Connected AI](https://app.evolving-cognition.com/connected-ai). Your assistant cannot
-transcribe a video from the chat; see [Videos and transcripts](#videos-and-transcripts).
+Settings › Connected AI in the Cognition app. Your assistant cannot transcribe a video from the
+chat; see Videos and transcripts below.
 
-Using the connector takes Cognition Pro. See the plans at https://app.evolving-cognition.com/subscribe.
+Using the connector takes Cognition Pro. See the plans in the Cognition app.
 
-## Install
+## Add it to your assistant
 
-**Claude Code.** Run:
+The steps for each assistant, with the server address to copy, are on the **Connect your AI
+assistant** page of Evolving Cognition's help.
 
-```
-/plugin marketplace add GiGaSoftwareDevelopment/cognition-ai
-/plugin install evolving-cognition@cognition-ai
-```
-
-Restart Claude Code if it asks, then run `/mcp`, choose **cognition** and sign in. Your browser
-opens Cognition. Sign in, choose what to allow, and return to Claude Code.
+**Claude Code.** Follow the Claude Code steps on that page. Your browser opens Cognition. Sign in,
+choose what to allow, and return to Claude Code.
 
 **The Claude apps and Cowork.** Open Customize › Plugins and add Evolving Cognition. Then choose
-**Connect** and sign in to Cognition. You can also add the server URL below as a custom connector:
-Customize › Connectors › **+** › **Add custom connector**.
+**Connect** and sign in to Cognition.
 
-**ChatGPT, Gemini and any other assistant.** Add the server URL as a custom connector in your
+**ChatGPT, Gemini and any other assistant.** Add Cognition's server as a custom connector in your
 assistant's connector settings, then connect and sign in to Cognition.
-
-```
-https://mcp.evolving-cognition.com/mcp
-```
-
-Step-by-step help for each assistant: https://evolving-cognition.com/help/connect-ai
 
 Where the assistant can show cards, Cognition answers some requests with one: a quiz you take there,
 your due flashcards with their pictures and sounds, what's due this week, a workspace's bookmarks
@@ -64,8 +53,7 @@ and names the source and its date in each question or card.
 
 - Your assistant cannot transcribe a video, and Cognition does not transcribe one from the chat.
 - To keep a video, your assistant saves its link as a bookmark, and you confirm. Then you transcribe
-  it in the Cognition app or with
-  [Cognition for Chrome](https://chromewebstore.google.com/detail/cognition-for-chrome/jjmgmbicjepgnpoimjkifbglidjmekne).
+  it in the Cognition app or with Evolving Cognition for Chrome, from the Chrome Web Store.
 - If you already have a transcript, pasted or from YouTube itself, your assistant saves it as a note,
   linked to its bookmark if you have one (the **save-transcript** skill).
 - Nothing in the chat uploads a file to Cognition, such as a video, a recording or a PDF. Add those
